@@ -8,5 +8,6 @@ export default function RootLayout() {
 
     <Stack.Screen name = "index" />
     <Stack.Screen name = "meal" />
+     <Stack.Screen name="results" />
   </Stack>
 }
